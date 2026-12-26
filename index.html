@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hexmonger</title>
+<meta name="description" content="Buy, trade and steal your way across a hex map. A ten-minute strategy game against three merchants who hold grudges.">
+<meta property="og:title" content="Hexmonger">
+<meta property="og:description" content="Buy, trade and steal your way across a hex map. A ten-minute strategy game against three merchants who hold grudges.">
+<meta property="og:image" content="https://vadym-rogynskyi.github.io/hexmonger/cover.jpg">
+<meta property="og:url" content="https://vadym-rogynskyi.github.io/hexmonger/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#00A6A6">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c" role="application" aria-label="Hex map"></canvas><aside><h1>Hex<br>monger</h1><div class="p" id="p"></div><p id="m" aria-live="polite"></p><div class="b" id="a"></div><div class="b"><button id="en">End turn</button><button class="o" id="nw">New map</button></div><p>Each hex you hold pays 1 coin a turn, a market pays 3. Soldiers cost 3 coins. Attackers must outnumber defenders; walls count as 2 extra.</p></aside>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
